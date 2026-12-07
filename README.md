@@ -55,33 +55,71 @@ Lenticulizer is a Windows-first desktop tool for people who 3D print lenticular 
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>LPI, views, build quality and phase offset</b><br><img src="docs/images/interlace-settings.png" alt="LPI, views, build quality and phase offset with horizontal lenses"></td>
-    <td width="50%" align="center"><b>Automatic mode with an angled 3D preview</b><br><img src="docs/images/optics.png" alt="Automatic mode: calculated lens geometry with an angled 3D preview"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Reference heightmap with detected lens pitch</b><br><img src="docs/images/reference-heightmap.png" alt="Reference heightmap with detected lens pitch and registration"></td>
-    <td align="center"><b>Blender integration</b><br><img src="docs/images/blender.png" alt="Blender integration"></td>
-  </tr>
-</table>
+<details>
+<summary>LPI, views, build quality and phase offset</summary>
+
+<img src="docs/images/interlace-settings.png" alt="LPI, views, build quality and phase offset with horizontal lenses">
+
+</details>
+
+<details>
+<summary>Automatic mode with an angled 3D preview</summary>
+
+<img src="docs/images/optics.png" alt="Automatic mode: calculated lens geometry with an angled 3D preview">
+
+</details>
+
+<details>
+<summary>Reference heightmap with detected lens pitch</summary>
+
+<img src="docs/images/reference-heightmap.png" alt="Reference heightmap with detected lens pitch and registration">
+
+</details>
+
+<details>
+<summary>Blender integration</summary>
+
+<img src="docs/images/blender.png" alt="Blender integration">
+
+</details>
 
 <details>
 <summary><b>More screenshots</b></summary>
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Project and printer setup</b><br><img src="docs/images/project-setup.png" alt="Project and printer setup"></td>
-    <td width="50%" align="center"><b>Manual mode: thickness, base height and viewing angle set by hand</b><br><img src="docs/images/manual-mode.png" alt="Manual mode: thickness, base height and viewing angle set by hand"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Lens-Free Relief output with its prism height setting</b><br><img src="docs/images/relief-mode.png" alt="Lens-Free Relief output with its prism height setting"></td>
-    <td align="center"><b>Calibration coupon options</b><br><img src="docs/images/calibration.png" alt="Calibration coupon options"></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><b>Built-in Help & About guide</b><br><img src="docs/images/help.png" alt="Built-in Help & About guide"></td>
-  </tr>
-</table>
+<details>
+<summary>Project and printer setup</summary>
+
+<img src="docs/images/project-setup.png" alt="Project and printer setup">
+
+</details>
+
+<details>
+<summary>Manual mode: thickness, base height and viewing angle set by hand</summary>
+
+<img src="docs/images/manual-mode.png" alt="Manual mode: thickness, base height and viewing angle set by hand">
+
+</details>
+
+<details>
+<summary>Lens-Free Relief output with its prism height setting</summary>
+
+<img src="docs/images/relief-mode.png" alt="Lens-Free Relief output with its prism height setting">
+
+</details>
+
+<details>
+<summary>Calibration coupon options</summary>
+
+<img src="docs/images/calibration.png" alt="Calibration coupon options">
+
+</details>
+
+<details>
+<summary>Built-in Help &amp; About guide</summary>
+
+<img src="docs/images/help.png" alt="Built-in Help &amp; About guide">
+
+</details>
 </details>
 
 ## Download
